@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "siddharth",
+  "builds": [
+    {
+      "src": "**/*",
+      "use": "@vercel/static"
+    }
+  ]
+}
